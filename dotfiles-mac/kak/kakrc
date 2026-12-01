@@ -1,0 +1,29 @@
+colorscheme catppuccin-mocha
+addhl global/ number-lines -relative -separator ' '
+addhl global/ show-matching
+def -override new %{
+    nop %sh{
+        zellij action new-pane -- kak -c "$kak_session"
+    }
+}
+def copen %{
+    set global jumpclient %val{client}
+    nop %sh{
+        zellij action new-pane \
+        -d down \
+        --height 25% \
+        -- kak \
+        -c "$kak_session" \
+        -e "set global toolsclient %val{client}"
+        zellij action resize decrease 
+        zellij action focus-previous-pane
+    }
+}
+source ~/.config/kak/plugins/fzf.kak/rc/fzf.kak
+source ~/.config/kak/plugins/fzf.kak/rc/modules/fzf-file.kak
+source ~/.config/kak/plugins/fzf.kak/rc/modules/fzf-grep.kak
+source ~/.config/kak/plugins/fzf.kak/rc/modules/fzf-buffer.kak
+map global normal <c-p> ': fzf-mode<ret>'
+try %{
+    source .kakrc
+}
