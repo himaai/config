@@ -1,0 +1,8 @@
+#!/bin/sh
+ln -sfn /home/himai/Configuration/dotfiles/kak /home/himai/.config/kak
+ln -sfn /home/himai/Configuration/dotfiles/foot /home/himai/.config/foot
+ln -sfn /home/himai/Configuration/dotfiles/fuzzel /home/himai/.config/fuzzel
+ln -sfn /home/himai/Configuration/dotfiles/labwc /home/himai/.config/labwc
+ln -sfn /home/himai/Configuration/dotfiles/zellij /home/himai/.config/zellij
+ln -sfn /home/himai/Configuration/dotfiles/zsh/.zshrc /home/himai/.zshrc
+ln -sfn /home/himai/Configuration/dotfiles/zsh/.zshrc /root/.config/.zshrc

@@ -1,0 +1,128 @@
+<?xml version="1.0"?>
+<labwc_config>
+  <core>
+    <decoration>server</decoration>
+    <gap>4</gap>
+  </core>
+  <theme>
+      <dropShadows>yes</dropShadows>
+      <font place="ActiveWindow">
+          <name>JetBrains Mono</name>
+          <size>14</size>
+      </font>
+      <font place="InactiveWindow">
+          <name>JetBrains Mono</name>
+          <size>14</size>
+      </font>
+  </theme>
+  <desktops number="5">
+    <names>
+      <name>1</name>
+      <name>2</name>
+      <name>3</name>
+      <name>4</name>
+      <name>5</name>
+    </names>
+    <popupTime>0</popupTime>
+  </desktops>
+  <keyboard>
+    <!-- Noctalia -->
+    <keybind key="W-Return">
+      <action name="Execute" command="foot"/>
+    </keybind>
+    <keybind key="W-d">
+      <action name="Execute" command="fuzzel --list-executables-in-path"/>
+    </keybind>
+
+    <!-- Window state -->
+    <keybind key="W-q">
+      <action name="Kill"/>
+    </keybind>
+    <keybind key="W-w">
+      <action name="Close"/>
+    </keybind>
+    <keybind key="W-f">
+      <action name="ToggleFullscreen"/>
+    </keybind>
+    <keybind key="W-s">
+      <action name="ToggleShade"/>
+    </keybind>
+    <keybind key="W-a">
+      <action name="ToggleMaximize"/>
+    </keybind>
+
+    <!-- Change focus -->
+    <keybind key="W-period">
+      <action name="PreviousWindowImmediate" workspace="current"/>
+    </keybind>
+    <keybind key="W-comma">
+      <action name="NextWindowImmediate" workspace="current"/>
+    </keybind>
+    <keybind key="W-S-period">
+      <action name="PreviousWindow" workspace="current"/>
+    </keybind>
+    <keybind key="W-S-comma">
+      <action name="NextWindow" workspace="current"/>
+    </keybind>
+
+
+    <!-- Tile focused window --> 
+    <keybind key="W-semicolon">
+      <action name="ToggleSnapToEdge" direction="center"/>
+    </keybind>
+    <keybind key="W-h">
+      <action name="ToggleSnapToEdge" direction="left" combine="yes"/>
+    </keybind>
+    <keybind key="W-l">
+      <action name="ToggleSnapToEdge" direction="right" combine="yes"/>
+    </keybind>
+    <keybind key="W-k">
+      <action name="ToggleSnapToEdge" direction="up" combine="yes"/>
+    </keybind>
+    <keybind key="W-j">
+      <action name="ToggleSnapToEdge" direction="down" combine="yes"/>
+    </keybind>
+
+    <!-- Zoom in and out -->
+    <keybind key="W-e">
+      <action name="ZoomOut"/>
+    </keybind>
+    <keybind key="W-r">
+      <action name="ZoomIn"/>
+    </keybind>
+
+    <!-- Switch workspace -->
+    <keybind key="W-1">
+      <action name="GoToDesktop" to="1"/>
+    </keybind>
+    <keybind key="W-2">
+      <action name="GoToDesktop" to="2"/>
+    </keybind>
+    <keybind key="W-3">
+      <action name="GoToDesktop" to="3"/>
+    </keybind>
+    <keybind key="W-4">
+      <action name="GoToDesktop" to="4"/>
+    </keybind>
+    <keybind key="W-5">
+      <action name="GoToDesktop" to="5"/>
+    </keybind>
+
+    <!-- Move window to workspace -->
+    <keybind key="W-S-1">
+      <action name="SendToDesktop" to="1" follow="no"/>
+    </keybind>
+    <keybind key="W-S-2">
+      <action name="SendToDesktop" to="2" follow="no"/>
+    </keybind>
+    <keybind key="W-S-3">
+      <action name="SendToDesktop" to="3" follow="no"/>
+    </keybind>
+    <keybind key="W-S-4">
+      <action name="SendToDesktop" to="4" follow="no"/>
+    </keybind>
+    <keybind key="W-S-5">
+      <action name="SendToDesktop" to="5" follow="no"/>
+    </keybind>
+  </keyboard>
+</labwc_config>

@@ -1,0 +1,19 @@
+[[language]]
+name = "c"
+auto-format = true
+formatter = { command = "clang-format", args = ["--style=file"] }
+
+[[language]]
+name = "cpp"
+auto-format = true
+formatter = { command = "clang-format", args = ["--style=file"] }
+
+[[language]]
+name = "lua"
+formatter = { command = "stylua", args = ["-"] }
+auto-format = true
+
+[[language]]
+name = "haskell"
+formatter = { command = "ormolu", args = ["--stdin-input-file", "-"] }
+auto-format = true

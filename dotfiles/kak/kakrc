@@ -1,4 +1,3 @@
-colorscheme catppuccin-mocha
 addhl global/ number-lines -relative -separator ' '
 addhl global/ show-matching
 def -override new %{
@@ -19,11 +18,6 @@ def copen %{
         zellij action focus-previous-pane
     }
 }
-source ~/.config/kak/plugins/fzf.kak/rc/fzf.kak
-source ~/.config/kak/plugins/fzf.kak/rc/modules/fzf-file.kak
-source ~/.config/kak/plugins/fzf.kak/rc/modules/fzf-grep.kak
-source ~/.config/kak/plugins/fzf.kak/rc/modules/fzf-buffer.kak
-map global normal <c-p> ': fzf-mode<ret>'
 try %{
     source .kakrc
 }

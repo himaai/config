@@ -1,0 +1,243 @@
+[audio]
+enable_overdrive = true
+
+[bar.default]
+center = []
+concave_edge_corners = false
+end = [ "media", "tray", "clipboard", "screenshot", "notifications", "volume", "clock" ]
+font_family = "JetBrainsMono Nerd Font Mono"
+margin_ends = 0
+position = "bottom"
+radius = 0
+shadow = false
+start = [ "control-center", "launcher", "Spacer", "workspaces", "Spacer", "taskbar" ]
+thickness = 28
+
+    [bar.default.dead_zone.actions]
+    right = "none"
+
+[control_center]
+hidden_tabs = [ "power", "screen-time" ]
+sidebar = "full"
+sidebar_section = "none"
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "nightlight"
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = false
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 660.0
+
+[location]
+address = "Bucharest, Romania"
+
+[lockscreen]
+fingerprint = false
+transition = []
+wallpaper = "/home/himai/Pictures/Wallpapers/Disco.png"
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@WL-1", "lockscreen-login-box@WAYLAND-1", "lockscreen-login-box@DP-3" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 540.0
+    output = "DP-3"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
+        background_color = "surface_variant"
+        background_opacity = 1.0
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = false
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = false
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WAYLAND-1"]
+    box_height = 196.0
+    box_width = 720.0
+    cx = 320.0
+    cy = 267.71829223632812
+    output = "WAYLAND-1"
+    placement_height = 360.0
+    placement_width = 640.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WAYLAND-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 474.5
+    cy = 757.68341064453125
+    output = "WL-1"
+    placement_height = 1014.0
+    placement_width = 949.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[notification]
+background_opacity = 0.99999997764825821
+border_width = 2.0
+layer = "overlay"
+
+[osd]
+border_width = 2.0
+
+[shell]
+avatar_path = "/home/himai/Pictures/Wallpapers/Disco.png"
+font_family = "DejaVu Sans"
+screen_time_enabled = true
+
+    [shell.animation]
+    enabled = false
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.launcher]
+    category_icons_only = true
+    layout = "simple"
+
+    [shell.panel]
+    border_width = 2.0
+    clipboard_position = "auto"
+    control_center_placement = "floating"
+    launcher_position = "auto"
+    open_near_click_clipboard = true
+    open_near_click_control_center = true
+    open_near_click_launcher = true
+    open_near_click_session = true
+    session_placement = "floating"
+    session_position = "center"
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+
+    [shell.shadow]
+    direction = "center"
+
+[theme]
+builtin = "Gruvbox"
+community_palette = "Gruber Darker"
+shell_mode = "dark"
+source = "community"
+
+    [theme.templates]
+    builtin_ids = [ "qt" ]
+    enable_community_templates = false
+
+[wallpaper]
+enabled = false
+
+    [wallpaper.default]
+    path = "/home/himai/Pictures/Wallpapers/Disco.png"
+
+    [wallpaper.last]
+    path = "/home/himai/Pictures/Wallpapers/Disco.png"
+
+    [wallpaper.monitors.DP-3]
+    path = "/home/himai/Pictures/Wallpapers/Disco.png"
+
+[widget.Spacer]
+type = "spacer"
+
+[widget.control-center]
+glyph = "grid-dots"
+
+[widget.media]
+hide_when_no_media = true
+
+[widget.taskbar]
+icon_scale = 1.5000000000000002
+pinned = [ "Firefox", "Foot", "Helix", "Steam", "Discord" ]
+pinned_opacity = 1.0
+window_title_max_width = 59

@@ -1,0 +1,8 @@
+tabbar tabbox {
+  margin: 4px 0px;
+  padding: 0px 0px;
+}
+
+tabbar tabbox tab label {
+  font-size: 16px;
+}

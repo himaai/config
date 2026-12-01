@@ -1,0 +1,3 @@
+wlr-randr --output DP-1 --mode 2560x1440@165Hz &
+pipewire &
+swaybg -i ~/Configuration/assets/Disco.png

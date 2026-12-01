@@ -1,0 +1,16 @@
+{
+  "plugins": {
+    "gruber-darker.nvim": {
+      "rev": "35cb97959ef01f7193c94c404c13ddb3d4346654",
+      "src": "https://github.com/blazkowolf/gruber-darker.nvim"
+    },
+    "mini.jump2d": {
+      "rev": "f9a6b414b662c02d599774ea3b4b49cdb1d95aa5",
+      "src": "https://github.com/nvim-mini/mini.jump2d"
+    },
+    "mini.pick": {
+      "rev": "fda834789d64858c15e2a875770b3fca17c3d10c",
+      "src": "https://github.com/nvim-mini/mini.pick"
+    }
+  }
+}
